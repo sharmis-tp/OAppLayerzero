@@ -48,3 +48,7 @@ production environments without thorough review and security analysis.
 
 João Barbosa  
 Email: [joaoocb@gmail.com](mailto:joaoocb@gmail.com)
+
+## Credits
+
+`package.json` names Joao Barbosa as the original author of this code.
